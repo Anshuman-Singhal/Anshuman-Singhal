@@ -49,8 +49,6 @@ I like building things from scratch to see how they actually work. A few favorit
   <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/Anshuman-Singhal/Anshuman-Singhal/output/github-contribution-grid-snake.svg">
 </picture>
 
-<sub>Regenerates daily. No stats cards here on purpose: the work can speak first.</sub>
-
 ## Rabbit holes
 
 I love learning random new things and working on random projects. So far that has meant building my own PC, building my own keyboard, learning cardistry and magic tricks, playing the guitar, and video editing, among other things. Also big fan of space and science related topics. My corner of Twitter is a mix of entertainment and education across tech, finance, science, and education, with the occasional doom scroll.
