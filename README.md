@@ -2,14 +2,14 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=E8B34B&center=true&vCenter=true&width=560&lines=Hey%2C+I%27m+Anshuman;I+build+AI+systems+and+ship+them;I+made+a+game+about+the+edge+of+space;I+like+building+things+from+scratch" alt="Typing animation"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=E8B34B&center=true&vCenter=true&width=880&lines=Hey%2C+I%27m+Anshuman;I+build+AI+systems+and+ship+them;I+run+a+daily+game+where+you+aim+to+reach+the+edge+of+space;I+like+building+things+from+scratch" alt="Typing animation"/>
   </a>
 </p>
 
 - 🎓 M&T program at UPenn (Wharton + Penn Engineering) Class of ’27
 - 📍 Allen, Texas → Philadelphia
 - 🎯 Forward Deployed Engineering || Product || Tech & Hardware || New and Interesting things
-- 🚀 I run a daily game about the edge of space
+- 🚀 I run a daily game where you aim to reach the edge of space
 
 ## The game
 
@@ -75,4 +75,4 @@ I love learning random new things and working on random projects. So far that ha
 
 <sub>The resume version of all this lives on LinkedIn. This page is the human version.</sub>
 
-<sub>Last updated: November 29, 2026</sub>
+<sub>Last updated: November 30, 2026</sub>
