@@ -37,15 +37,11 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-2. 💪 Opened PR [#12350](https://github.com/langchain-ai/langchainjs/pull/12350) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-3. 💪 Opened PR [#12349](https://github.com/langchain-ai/langchainjs/pull/12349) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-4. 💪 Opened PR [#3252](https://github.com/modelcontextprotocol/typescript-sdk/pull/3252) in [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
 <!--END_SECTION:activity-->
 
 <sub>This section updates itself from my GitHub activity. The daily open source habit keeps it fresh.</sub>
 
-## The graph, but make it a game
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Anshuman-Singhal/Anshuman-Singhal/output/github-contribution-grid-snake-dark.svg">
