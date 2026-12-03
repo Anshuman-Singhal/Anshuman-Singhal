@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#673](https://github.com/unjs/ofetch/pull/673) in [unjs/ofetch](https://github.com/unjs/ofetch)
-2. 💪 Opened PR [#672](https://github.com/unjs/ofetch/pull/672) in [unjs/ofetch](https://github.com/unjs/ofetch)
-3. 💪 Opened PR [#671](https://github.com/unjs/ofetch/pull/671) in [unjs/ofetch](https://github.com/unjs/ofetch)
-4. 💪 Opened PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
+1. 💪 Opened PR [#212](https://github.com/unjs/ohash/pull/212) in [unjs/ohash](https://github.com/unjs/ohash)
+2. 💪 Opened PR [#430](https://github.com/unjs/ufo/pull/430) in [unjs/ufo](https://github.com/unjs/ufo)
+3. 💪 Opened PR [#429](https://github.com/unjs/ufo/pull/429) in [unjs/ufo](https://github.com/unjs/ufo)
+4. 💪 Opened PR [#428](https://github.com/unjs/ufo/pull/428) in [unjs/ufo](https://github.com/unjs/ufo)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
