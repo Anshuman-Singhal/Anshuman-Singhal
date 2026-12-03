@@ -4,7 +4,9 @@
 The snake starts short and grows by one segment for every contribution square
 it eats, up to a cap of 28 segments (past the cap the tail sheds as usual, so
 the solver always has room). It eats the colored squares in chronological
-order, pathfinding with BFS around its own body. The loop is 12 seconds;
+order, pathfinding with BFS around its own body, then swims back to its
+starting square so the loop can begin again. Pathfinding may use a one-square
+margin outside the grid when it needs the room. The loop is 12 seconds;
 movement finishes at 93% and eaten squares restore at 96%, so the graph is
 whole at the start of every cycle.
 
@@ -73,7 +75,7 @@ def bfs(start, goal, blocked, width, height):
         cur = q.popleft()
         for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
             n = (cur[0] + dx, cur[1] + dy)
-            if 0 <= n[0] < width and 0 <= n[1] < height and n not in blocked and n not in prev:
+            if -1 <= n[0] <= width and -1 <= n[1] <= height and n not in blocked and n not in prev:
                 prev[n] = cur
                 if n == goal:
                     path = []
@@ -91,58 +93,55 @@ def solve(grid, width, height):
     eat_step maps each colored cell to the step it gets eaten."""
     targets = sorted((c, r) for (c, r), lvl in grid.items() if lvl > 0)
     first_row = targets[0][1] if targets else 3
-    body = [(-1, first_row), (-2, first_row), (-3, first_row)]  # head first, off-grid
+    start = (-1, first_row)
+    body = [start, (-2, first_row), (-3, first_row)]  # head first, off-grid
     heads = [body[0]]
-    lengths = [START_LEN]
+    lengths = [len(body)]
     eat_step = {}
     remaining = set(targets)
     t = 0
-    guard = 0
-    while remaining:
-        guard += 1
-        if guard > 400:
-            raise SystemExit("solver failed to clear the graph")
-        goal = min(remaining)  # chronological: targets sorted by (col, row)
+
+    def plan(goal):
         blocked = set(body[1:])
         blocked.discard(body[-1])  # tail cell frees up as the snake moves
-        if body[0][0] < 0:
+        if body[0][0] < 0 and body[0] != goal:
             entry = (0, body[0][1])
             rest = bfs(entry, goal, blocked, width, height)
-            path = None if rest is None else [entry] + rest
-        else:
-            path = bfs(body[0], goal, blocked, width, height)
-        if path is None:
+            return None if rest is None else [entry] + rest
+        return bfs(body[0], goal, blocked, width, height)
+
+    def take_step(goal):
+        nonlocal t
+        path = plan(goal)
+        if not path:
             # survival move: step toward the tail to free space, then retry
             chase = bfs(body[0], body[-1], set(body[1:-1]), width, height)
             if not chase:
                 raise SystemExit("solver trapped with no survival move")
             path = chase[:1]
-            goal = None
-        for nxt in path:
-            eating = nxt in remaining
-            body.insert(0, nxt)
-            if eating:
-                remaining.discard(nxt)
-                t += 1
-                eat_step[nxt] = t
-                if len(body) > MAX_LEN:
-                    body.pop()
-            else:
-                body.pop()
-                t += 1
-            heads.append(body[0])
-            lengths.append(len(body))
-            if goal is not None and nxt == goal:
-                break
-    # exit: glide off the right edge on the final row
-    row = body[0][1]
-    while body[0][0] < width + 1:
-        nxt = (body[0][0] + 1, row)
+        nxt = path[0]
+        eating = nxt in remaining
         body.insert(0, nxt)
-        body.pop()
+        if eating:
+            remaining.discard(nxt)
+            eat_step[nxt] = t + 1
+            if len(body) > MAX_LEN:
+                body.pop()
+        else:
+            body.pop()
         t += 1
         heads.append(body[0])
         lengths.append(len(body))
+
+    while remaining:
+        if t > 3000:
+            raise SystemExit("solver failed to clear the graph")
+        take_step(min(remaining))  # chronological: targets sorted by (col, row)
+    # swim home: back to the starting square so the loop wraps cleanly
+    while body[0] != start:
+        if t > 3000:
+            raise SystemExit("solver failed to return to the start")
+        take_step(start)
     return heads, lengths, eat_step
 
 
@@ -216,7 +215,8 @@ def build_svg(grid, width, height, palette):
     w = width * STEP - (STEP - CELL)
     h = height * STEP - (STEP - CELL)
     return (
-        f'<svg viewBox="-2 -2 {w + 4} {h + 4}" width="{w + 4}" height="{h + 4}" '
+        f'<svg viewBox="{-STEP - 2} {-STEP - 2} {w + 2 * STEP + 4} {h + 2 * STEP + 4}" '
+        f'width="{w + 2 * STEP + 4}" height="{h + 2 * STEP + 4}" '
         f'xmlns="http://www.w3.org/2000/svg"><desc>Generated with generate_snake.py: '
         f"the snake grows as it eats</desc><style>{''.join(css)}</style>"
         f"{''.join(rects)}<g class=\"snake\">{''.join(segs)}</g></svg>"
