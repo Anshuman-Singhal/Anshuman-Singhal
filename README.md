@@ -43,8 +43,6 @@ I like building things from scratch to see how they actually work. A few favorit
 4. 💪 Opened PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
 <!--END_SECTION:activity-->
 
-<sub>This section updates itself from my GitHub activity. The daily open source habit keeps it fresh.</sub>
-
 ## Contribution snake
 
 <picture>
@@ -73,6 +71,4 @@ I love learning random new things and working on random projects. So far that ha
   <a href="https://karman.day"><img src="https://img.shields.io/badge/Play-karman.day-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="karman.day"/></a>
 </p>
 
-<sub>The resume version of all this lives on LinkedIn. This page is the human version.</sub>
-
-<sub>Last updated: November 30, 2026</sub>
+<sub>Last updated: December 3, 2026</sub>

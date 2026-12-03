@@ -37,13 +37,11 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-2. 💪 Opened PR [#12350](https://github.com/langchain-ai/langchainjs/pull/12350) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-3. 💪 Opened PR [#12349](https://github.com/langchain-ai/langchainjs/pull/12349) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-4. 💪 Opened PR [#3252](https://github.com/modelcontextprotocol/typescript-sdk/pull/3252) in [modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk)
+1. 💪 Opened PR [#673](https://github.com/unjs/ofetch/pull/673) in [unjs/ofetch](https://github.com/unjs/ofetch)
+2. 💪 Opened PR [#672](https://github.com/unjs/ofetch/pull/672) in [unjs/ofetch](https://github.com/unjs/ofetch)
+3. 💪 Opened PR [#671](https://github.com/unjs/ofetch/pull/671) in [unjs/ofetch](https://github.com/unjs/ofetch)
+4. 💪 Opened PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
 <!--END_SECTION:activity-->
-
-<sub>This section updates itself from my GitHub activity. The daily open source habit keeps it fresh.</sub>
 
 ## Contribution snake
 
@@ -73,6 +71,4 @@ I love learning random new things and working on random projects. So far that ha
   <a href="https://karman.day"><img src="https://img.shields.io/badge/Play-karman.day-111111?style=for-the-badge&logo=rocket&logoColor=white" alt="karman.day"/></a>
 </p>
 
-<sub>The resume version of all this lives on LinkedIn. This page is the human version.</sub>
-
-<sub>Last updated: November 30, 2026</sub>
+<sub>Last updated: December 3, 2026</sub>
