@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#253](https://github.com/sveltejs/devalue/pull/253) in [sveltejs/devalue](https://github.com/sveltejs/devalue)
-2. 💪 Opened PR [#252](https://github.com/sveltejs/devalue/pull/252) in [sveltejs/devalue](https://github.com/sveltejs/devalue)
-3. 💪 Opened PR [#212](https://github.com/unjs/ohash/pull/212) in [unjs/ohash](https://github.com/unjs/ohash)
-4. 💪 Opened PR [#430](https://github.com/unjs/ufo/pull/430) in [unjs/ufo](https://github.com/unjs/ufo)
+1. 💪 Opened PR [#45](https://github.com/lukeed/mri/pull/45) in [lukeed/mri](https://github.com/lukeed/mri)
+2. 💪 Opened PR [#58](https://github.com/antfu/utils/pull/58) in [antfu/utils](https://github.com/antfu/utils)
+3. 💪 Opened PR [#253](https://github.com/sveltejs/devalue/pull/253) in [sveltejs/devalue](https://github.com/sveltejs/devalue)
+4. 💪 Opened PR [#252](https://github.com/sveltejs/devalue/pull/252) in [sveltejs/devalue](https://github.com/sveltejs/devalue)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
