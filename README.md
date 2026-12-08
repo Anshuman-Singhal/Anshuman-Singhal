@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#191](https://github.com/lukeed/sirv/pull/191) in [lukeed/sirv](https://github.com/lukeed/sirv)
-2. 💪 Opened PR [#191](https://github.com/lukeed/sirv/pull/191) in [lukeed/sirv](https://github.com/lukeed/sirv)
-3. 💪 Opened PR [#767](https://github.com/theskumar/python-dotenv/pull/767) in [theskumar/python-dotenv](https://github.com/theskumar/python-dotenv)
-4. 💪 Opened PR [#45](https://github.com/lukeed/mri/pull/45) in [lukeed/mri](https://github.com/lukeed/mri)
+1. 💪 Opened PR [#184](https://github.com/unjs/hookable/pull/184) in [unjs/hookable](https://github.com/unjs/hookable)
+2. 🎉 Merged PR [#191](https://github.com/lukeed/sirv/pull/191) in [lukeed/sirv](https://github.com/lukeed/sirv)
+3. 💪 Opened PR [#191](https://github.com/lukeed/sirv/pull/191) in [lukeed/sirv](https://github.com/lukeed/sirv)
+4. 💪 Opened PR [#767](https://github.com/theskumar/python-dotenv/pull/767) in [theskumar/python-dotenv](https://github.com/theskumar/python-dotenv)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
