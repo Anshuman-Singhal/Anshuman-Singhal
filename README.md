@@ -53,7 +53,7 @@ I like building things from scratch to see how they actually work. A few favorit
 
 ## Rabbit holes
 
-I love learning random new things and working on random projects. So far that has meant building my own PC, building my own keyboard, learning cardistry and magic tricks, playing the guitar, and video editing, among other things. Also big fan of space and science related topics. My corner of Twitter is a mix of entertainment and education across tech, finance, science, and education, with the occasional doom scroll.
+I love learning random new things and working on random projects. So far that has meant building my own PC, building my own keyboard, learning cardistry and magic tricks, playing the guitar, and video editing, among other things. Also a big fan of space and science related topics. Generally interested in education across tech, finance, science, and entertainment.
 
 ## Toolbox
 
