@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#2194](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2194) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
-2. 💪 Opened PR [#2193](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2193) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
-3. 💪 Opened PR [#184](https://github.com/unjs/hookable/pull/184) in [unjs/hookable](https://github.com/unjs/hookable)
-4. 🎉 Merged PR [#191](https://github.com/lukeed/sirv/pull/191) in [lukeed/sirv](https://github.com/lukeed/sirv)
+1. 💪 Opened PR [#1291](https://github.com/wntrblm/nox/pull/1291) in [wntrblm/nox](https://github.com/wntrblm/nox)
+2. 💪 Opened PR [#1290](https://github.com/wntrblm/nox/pull/1290) in [wntrblm/nox](https://github.com/wntrblm/nox)
+3. 💪 Opened PR [#2194](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2194) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
+4. 💪 Opened PR [#2193](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2193) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
