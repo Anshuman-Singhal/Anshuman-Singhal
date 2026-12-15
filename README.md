@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1291](https://github.com/wntrblm/nox/pull/1291) in [wntrblm/nox](https://github.com/wntrblm/nox)
-2. 💪 Opened PR [#1290](https://github.com/wntrblm/nox/pull/1290) in [wntrblm/nox](https://github.com/wntrblm/nox)
-3. 💪 Opened PR [#2194](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2194) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
-4. 💪 Opened PR [#2193](https://github.com/prompt-toolkit/python-prompt-toolkit/pull/2193) in [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit)
+1. 🎉 Merged PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
+2. 🎉 Merged PR [#684](https://github.com/punkpeye/fastmcp/pull/684) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
+3. 🎉 Merged PR [#683](https://github.com/punkpeye/fastmcp/pull/683) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
+4. 💪 Opened PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
