@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
-2. 🎉 Merged PR [#684](https://github.com/punkpeye/fastmcp/pull/684) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
-3. 🎉 Merged PR [#683](https://github.com/punkpeye/fastmcp/pull/683) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
-4. 💪 Opened PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
+1. 💪 Opened PR [#783](https://github.com/tox-dev/platformdirs/pull/783) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+2. 💪 Opened PR [#782](https://github.com/tox-dev/platformdirs/pull/782) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+3. 💪 Opened PR [#781](https://github.com/tox-dev/platformdirs/pull/781) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
+4. 🎉 Merged PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
