@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#783](https://github.com/tox-dev/platformdirs/pull/783) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-2. 💪 Opened PR [#782](https://github.com/tox-dev/platformdirs/pull/782) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-3. 💪 Opened PR [#781](https://github.com/tox-dev/platformdirs/pull/781) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
-4. 🎉 Merged PR [#685](https://github.com/punkpeye/fastmcp/pull/685) in [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp)
+1. 💪 Opened PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. 💪 Opened PR [#3842](https://github.com/pypa/virtualenv/pull/3842) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. 💪 Opened PR [#3841](https://github.com/pypa/virtualenv/pull/3841) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+4. 💪 Opened PR [#783](https://github.com/tox-dev/platformdirs/pull/783) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
