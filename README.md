@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#413](https://github.com/made-in-common/magic-string/pull/413) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-2. 💪 Opened PR [#412](https://github.com/made-in-common/magic-string/pull/412) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-3. 💪 Opened PR [#411](https://github.com/made-in-common/magic-string/pull/411) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-4. 💪 Opened PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+2. 🎉 Merged PR [#3842](https://github.com/pypa/virtualenv/pull/3842) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+3. 🎉 Merged PR [#3841](https://github.com/pypa/virtualenv/pull/3841) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+4. 🎉 Merged PR [#783](https://github.com/tox-dev/platformdirs/pull/783) in [tox-dev/platformdirs](https://github.com/tox-dev/platformdirs)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
