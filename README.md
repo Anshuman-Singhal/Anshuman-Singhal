@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-2. 🎉 Merged PR [#404](https://github.com/tox-dev/pyproject-api/pull/404) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-3. 🎉 Merged PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-4. 💪 Opened PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+1. 💪 Opened PR [#438](https://github.com/tox-dev/sphinx-argparse-cli/pull/438) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+2. 💪 Opened PR [#437](https://github.com/tox-dev/sphinx-argparse-cli/pull/437) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+3. 💪 Opened PR [#436](https://github.com/tox-dev/sphinx-argparse-cli/pull/436) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+4. 🎉 Merged PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
