@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-2. 💪 Opened PR [#404](https://github.com/tox-dev/pyproject-api/pull/404) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-3. 💪 Opened PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
-4. 🎉 Merged PR [#3843](https://github.com/pypa/virtualenv/pull/3843) in [pypa/virtualenv](https://github.com/pypa/virtualenv)
+1. 🎉 Merged PR [#403](https://github.com/tox-dev/pyproject-api/pull/403) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+2. 🎉 Merged PR [#404](https://github.com/tox-dev/pyproject-api/pull/404) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+3. 🎉 Merged PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
+4. 💪 Opened PR [#405](https://github.com/tox-dev/pyproject-api/pull/405) in [tox-dev/pyproject-api](https://github.com/tox-dev/pyproject-api)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
