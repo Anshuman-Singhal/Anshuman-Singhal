@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#413](https://github.com/made-in-common/magic-string/pull/413) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-2. 🎉 Merged PR [#412](https://github.com/made-in-common/magic-string/pull/412) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-3. 🎉 Merged PR [#411](https://github.com/made-in-common/magic-string/pull/411) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
-4. 💪 Opened PR [#4801](https://github.com/tox-dev/tox/pull/4801) in [tox-dev/tox](https://github.com/tox-dev/tox)
+1. 🎉 Merged PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+2. 💪 Opened PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+3. 💪 Opened PR [#437](https://github.com/fastify/fastify-cors/pull/437) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
+4. 💪 Opened PR [#436](https://github.com/fastify/fastify-cors/pull/436) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
