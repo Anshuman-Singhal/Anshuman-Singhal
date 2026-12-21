@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#4801](https://github.com/tox-dev/tox/pull/4801) in [tox-dev/tox](https://github.com/tox-dev/tox)
-2. 💪 Opened PR [#4800](https://github.com/tox-dev/tox/pull/4800) in [tox-dev/tox](https://github.com/tox-dev/tox)
-3. 💪 Opened PR [#438](https://github.com/tox-dev/sphinx-argparse-cli/pull/438) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
-4. 💪 Opened PR [#437](https://github.com/tox-dev/sphinx-argparse-cli/pull/437) in [tox-dev/sphinx-argparse-cli](https://github.com/tox-dev/sphinx-argparse-cli)
+1. 🎉 Merged PR [#413](https://github.com/made-in-common/magic-string/pull/413) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
+2. 🎉 Merged PR [#412](https://github.com/made-in-common/magic-string/pull/412) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
+3. 🎉 Merged PR [#411](https://github.com/made-in-common/magic-string/pull/411) in [made-in-common/magic-string](https://github.com/made-in-common/magic-string)
+4. 💪 Opened PR [#4801](https://github.com/tox-dev/tox/pull/4801) in [tox-dev/tox](https://github.com/tox-dev/tox)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
