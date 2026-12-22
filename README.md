@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#2](https://github.com/Anshuman-Singhal/Kindling/pull/2) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-2. 💪 Opened PR [#2](https://github.com/Anshuman-Singhal/Kindling/pull/2) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-3. 🎉 Merged PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-4. 💪 Opened PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+1. 🎉 Merged PR [#6](https://github.com/Anshuman-Singhal/Kindling/pull/6) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+2. 💪 Opened PR [#6](https://github.com/Anshuman-Singhal/Kindling/pull/6) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+3. 🎉 Merged PR [#5](https://github.com/Anshuman-Singhal/Kindling/pull/5) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+4. 💪 Opened PR [#5](https://github.com/Anshuman-Singhal/Kindling/pull/5) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
