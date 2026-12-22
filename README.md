@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-2. 💪 Opened PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-3. 💪 Opened PR [#437](https://github.com/fastify/fastify-cors/pull/437) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
-4. 💪 Opened PR [#436](https://github.com/fastify/fastify-cors/pull/436) in [fastify/fastify-cors](https://github.com/fastify/fastify-cors)
+1. 🎉 Merged PR [#2](https://github.com/Anshuman-Singhal/Kindling/pull/2) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+2. 💪 Opened PR [#2](https://github.com/Anshuman-Singhal/Kindling/pull/2) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+3. 🎉 Merged PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+4. 💪 Opened PR [#1](https://github.com/Anshuman-Singhal/Kindling/pull/1) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
