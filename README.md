@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1290](https://github.com/wntrblm/nox/pull/1290) in [wntrblm/nox](https://github.com/wntrblm/nox)
-2. 💪 Opened PR [#1248](https://github.com/tox-dev/filelock/pull/1248) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
-3. 💪 Opened PR [#173](https://github.com/termcolor/termcolor/pull/173) in [termcolor/termcolor](https://github.com/termcolor/termcolor)
-4. 🎉 Merged PR [#1291](https://github.com/wntrblm/nox/pull/1291) in [wntrblm/nox](https://github.com/wntrblm/nox)
+1. 🎉 Merged PR [#7](https://github.com/Anshuman-Singhal/Kindling/pull/7) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+2. 💪 Opened PR [#7](https://github.com/Anshuman-Singhal/Kindling/pull/7) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
+3. 🎉 Merged PR [#1290](https://github.com/wntrblm/nox/pull/1290) in [wntrblm/nox](https://github.com/wntrblm/nox)
+4. 💪 Opened PR [#1248](https://github.com/tox-dev/filelock/pull/1248) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
