@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#7](https://github.com/Anshuman-Singhal/Kindling/pull/7) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-2. 💪 Opened PR [#7](https://github.com/Anshuman-Singhal/Kindling/pull/7) in [Anshuman-Singhal/Kindling](https://github.com/Anshuman-Singhal/Kindling)
-3. 🎉 Merged PR [#1290](https://github.com/wntrblm/nox/pull/1290) in [wntrblm/nox](https://github.com/wntrblm/nox)
-4. 💪 Opened PR [#1248](https://github.com/tox-dev/filelock/pull/1248) in [tox-dev/filelock](https://github.com/tox-dev/filelock)
+1. 🗣 Commented on [#12130](https://github.com/langchain-ai/langchainjs/pull/12130#issuecomment-8138767220) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
+2. ❌ Closed PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
+3. 🗣 Commented on [#12351](https://github.com/langchain-ai/langchainjs/pull/12351#issuecomment-8138765446) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
+4. ❌ Closed PR [#12350](https://github.com/langchain-ai/langchainjs/pull/12350) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
