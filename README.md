@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#12130](https://github.com/langchain-ai/langchainjs/pull/12130#issuecomment-8138767220) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-2. ❌ Closed PR [#12351](https://github.com/langchain-ai/langchainjs/pull/12351) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-3. 🗣 Commented on [#12351](https://github.com/langchain-ai/langchainjs/pull/12351#issuecomment-8138765446) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
-4. ❌ Closed PR [#12350](https://github.com/langchain-ai/langchainjs/pull/12350) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
+1. 💪 Opened PR [#284](https://github.com/jamielennox/requests-mock/pull/284) in [jamielennox/requests-mock](https://github.com/jamielennox/requests-mock)
+2. 💪 Opened PR [#283](https://github.com/jamielennox/requests-mock/pull/283) in [jamielennox/requests-mock](https://github.com/jamielennox/requests-mock)
+3. 💪 Opened PR [#282](https://github.com/jamielennox/requests-mock/pull/282) in [jamielennox/requests-mock](https://github.com/jamielennox/requests-mock)
+4. 🗣 Commented on [#12130](https://github.com/langchain-ai/langchainjs/pull/12130#issuecomment-8138767220) in [langchain-ai/langchainjs](https://github.com/langchain-ai/langchainjs)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
