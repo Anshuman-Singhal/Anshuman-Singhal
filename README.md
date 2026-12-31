@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#715](https://github.com/agronholm/typeguard/pull/715) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
-2. 🎉 Merged PR [#714](https://github.com/agronholm/typeguard/pull/714) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
-3. 🎉 Merged PR [#716](https://github.com/agronholm/typeguard/pull/716) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
-4. 💪 Opened PR [#716](https://github.com/agronholm/typeguard/pull/716) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
+1. 💪 Opened PR [#40](https://github.com/isaacs/path-scurry/pull/40) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
+2. 💪 Opened PR [#39](https://github.com/isaacs/path-scurry/pull/39) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
+3. 💪 Opened PR [#38](https://github.com/isaacs/path-scurry/pull/38) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
+4. 🎉 Merged PR [#715](https://github.com/agronholm/typeguard/pull/715) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
