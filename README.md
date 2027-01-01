@@ -37,10 +37,10 @@ I like building things from scratch to see how they actually work. A few favorit
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#40](https://github.com/isaacs/path-scurry/pull/40) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
-2. 💪 Opened PR [#39](https://github.com/isaacs/path-scurry/pull/39) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
-3. 💪 Opened PR [#38](https://github.com/isaacs/path-scurry/pull/38) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
-4. 🎉 Merged PR [#715](https://github.com/agronholm/typeguard/pull/715) in [agronholm/typeguard](https://github.com/agronholm/typeguard)
+1. 💪 Opened PR [#381](https://github.com/isaacs/rimraf/pull/381) in [isaacs/rimraf](https://github.com/isaacs/rimraf)
+2. 💪 Opened PR [#380](https://github.com/isaacs/rimraf/pull/380) in [isaacs/rimraf](https://github.com/isaacs/rimraf)
+3. 💪 Opened PR [#379](https://github.com/isaacs/rimraf/pull/379) in [isaacs/rimraf](https://github.com/isaacs/rimraf)
+4. 💪 Opened PR [#40](https://github.com/isaacs/path-scurry/pull/40) in [isaacs/path-scurry](https://github.com/isaacs/path-scurry)
 <!--END_SECTION:activity-->
 
 ## Contribution snake
